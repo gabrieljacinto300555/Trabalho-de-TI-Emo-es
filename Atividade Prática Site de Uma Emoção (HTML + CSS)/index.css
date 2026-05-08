@@ -1,0 +1,27 @@
+body{
+    text-align: center;
+    color:  rgb(227, 192, 123)
+    
+
+}
+@import url('https://fonts.googleapis.com/css2?family=Mouse+Memoirs&family=Truculenta:opsz,wght@12..72,100..900&display=swap');
+h2{
+    font-family: "Truculenta", sans-serif;
+}
+form{
+    background-color: khaki;
+padding: 30px;
+margin: 50px auto;
+width: 300px;
+border-radius: 12px;
+box-sizing: border-box;
+}
+input{
+    padding: 10px;
+    margin: 10px 0;
+    width: 100%;
+    border: 1px solid;
+    border-radius: 8px;
+    box-sizing: border-box;
+} 
+

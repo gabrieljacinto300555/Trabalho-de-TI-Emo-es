@@ -1,0 +1,17 @@
+.toystore.webp{
+    width:180px;
+  height:270px;
+  border-radius:20px;
+  object-fit:cover;
+  box-shadow:0 0 10px rgba(0,0,0,0.3);
+  transition:0.3s;
+}
+body {
+  text-align: center;
+  background-color: rgb(255, 247, 213);
+color: rgb(200, 166, 115);
+}
+
+table {
+  text-align: center;
+}
